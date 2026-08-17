@@ -1,0 +1,263 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #ffeef6;
+    color: #4a3040;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        radial-gradient(circle at 10% 20%, #ffd6e8 0, transparent 25%),
+        radial-gradient(circle at 90% 20%, #e7d8ff 0, transparent 25%),
+        radial-gradient(circle at 50% 100%, #ffdbe9 0, transparent 30%),
+        #fff5f9;
+}
+
+/* PAGE 1 */
+
+.birthday-card {
+    width: min(90%, 600px);
+    min-height: 650px;
+    margin: auto;
+    padding: 60px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+.balloons {
+    font-size: 55px;
+    margin-bottom: 25px;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    font-size: clamp(45px, 8vw, 75px);
+    color: #d95791;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #765568;
+    margin-bottom: 40px;
+}
+
+button {
+    border: none;
+    border-radius: 50px;
+    padding: 17px 30px;
+
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+
+    background: linear-gradient(135deg, #e86da7, #b978e8);
+
+    cursor: pointer;
+
+    box-shadow: 0 10px 25px rgba(190, 100, 160, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(190, 100, 160, 0.35);
+}
+
+.cake {
+    font-size: 75px;
+    margin-top: 50px;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+/* PAGE 2 */
+
+.message-page {
+    width: min(90%, 850px);
+    margin: auto;
+    padding: 60px 0;
+}
+
+.message-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    margin-bottom: 45px;
+}
+
+.message-header h1 {
+    margin: 0;
+    font-size: clamp(38px, 7vw, 65px);
+}
+
+.message-header span {
+    font-size: 35px;
+}
+
+.message-box {
+    background: rgba(255, 255, 255, 0.8);
+
+    border-radius: 22px;
+
+    padding: 8px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 25px rgba(120, 70, 100, 0.08);
+
+    border: 2px solid rgba(220, 120, 170, 0.15);
+}
+
+textarea {
+    display: block;
+
+    width: 100%;
+    min-height: 120px;
+
+    padding: 20px;
+
+    border: none;
+    outline: none;
+    resize: vertical;
+
+    border-radius: 18px;
+
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 17px;
+
+    color: #573d4d;
+}
+
+textarea::placeholder {
+    color: #c5a9b7;
+}
+
+.message-box.large textarea {
+    min-height: 220px;
+}
+
+.footer-text {
+    text-align: center;
+
+    margin: 40px 0 25px;
+
+    color: #a45d82;
+    font-size: 18px;
+}
+
+.back-button {
+    display: block;
+    margin: auto;
+
+    background: #ffffff;
+    color: #b65385;
+
+    border: 2px solid #efc0d8;
+
+    box-shadow: none;
+}
+
+.back-button:hover {
+    background: #fff5fa;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .birthday-card {
+        min-height: 100vh;
+    }
+
+    .message-page {
+        padding: 35px 0;
+    }
+
+    .message-header {
+        gap: 10px;
+    }
+
+    .message-header span {
+        font-size: 25px;
+    }
+}
+
+
+.writing-space {
+    min-height: 150px;
+    margin: 25px 0;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.35);
+
+    border-radius: 20px;
+
+    /* Remove this if you don't want any visible outline */
+    border: 1px dashed rgba(190, 100, 150, 0.25);
+}
+
+.writing-space h2 {
+    color: #d95791;
+    margin-bottom: 15px;
+}
+
+.writing-space p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #573d4d;
+}
+
+.large-space {
+    min-height: 250px;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 35px;
+    color: #d95791;
+    margin-top: 40px;
+}

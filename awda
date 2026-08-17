@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Birthday Message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <main class="message-page">
+
+        <div class="message-header">
+            <span>🎀</span>
+            <h1>Happy Birthday!</h1>
+            <span>🎀</span>
+        </div>
+
+        <div class="message-box">
+            <textarea placeholder="Write your first message here..."></textarea>
+        </div>
+
+        <div class="message-box">
+            <textarea placeholder="Write something you appreciate about her..."></textarea>
+        </div>
+
+        <div class="message-box">
+            <textarea placeholder="Write a favourite memory..."></textarea>
+        </div>
+
+        <div class="message-box large">
+            <textarea placeholder="Write your birthday message here..."></textarea>
+        </div>
+
+        <p class="footer-text">
+            Hope you have an amazing birthday ♡
+        </p>
+
+        <button class="back-button" onclick="goBack()">
+            ← Back
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
